@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#280f17">
+  <title>Für Sabrina · Weihnachten 2026</title>
+  <link rel="stylesheet" href="stil.css">
+  <script defer src="geschenk.js"></script>
+</head>
+<body>
+  <main>
+    <section class="auftakt" aria-labelledby="titel">
+      <div class="einladung">
+        <p class="datum">Weihnachten 2026</p>
+        <h1 id="titel">Für <em>Sabrina.</em></h1>
+        <p class="absender">Von Laura und Peter</p>
+        <button class="taste" id="oeffnen" type="button" aria-controls="inhalt" aria-expanded="false"><span>Geschenk öffnen</span><span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="buehne">
+        <button class="box-taste" id="box-oeffnen" type="button" aria-label="Geschenkbox öffnen" aria-controls="inhalt" aria-expanded="false"></button>
+        <div class="schaufenster" aria-hidden="true">
+          <div class="sterne"></div>
+          <i class="stern stern-eins">✦</i><i class="stern stern-zwei">✧</i><i class="stern stern-drei">✦</i>
+          <i class="stern stern-vier">✦</i><i class="stern stern-fuenf">✧</i>
+          <div class="schatten"></div>
+          <div class="box">
+            <div class="leuchten"></div>
+            <div class="schachtel"><div class="band"></div></div>
+            <div class="deckel"><div class="deckelflaeche"></div>
+              <div class="schleife"><i></i><i></i><b></b><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="inhalt" hidden>
+      <section class="film" id="film" aria-labelledby="filmtitel">
+        <div class="filmtext">
+          <h2 tabindex="-1" id="filmtitel">Dein Jahr <em>2026</em></h2>
+          <button class="taste filmstart" id="filmstart" type="button" hidden>Film abspielen <span aria-hidden="true">▶</span></button>
+          <a class="textlink" href="#karte">Zur Weihnachtskarte <span aria-hidden="true">↓</span></a>
+        </div>
+        <video id="video" controls playsinline preload="none" poster="titelbild.jpg" aria-label="Dein Jahr 2026, ein Film für Sabrina">
+          <source src="film.mp4" type="video/mp4">
+          <a href="film.mp4">Film öffnen</a>
+        </video>
+      </section>
+
+      <section class="karte" id="karte" aria-labelledby="kartentitel">
+        <article>
+          <span class="kartenstern" aria-hidden="true">✦</span>
+          <h2 id="kartentitel">Liebe Sabrina,</h2>
+          <p>wir wünschen dir ganz frohe Weihnachten und ein schönes neues Jahr 2027. Wir hoffen, dass dir dieser Rückblick gefallen hat.</p>
+          <p class="unterschrift">Alles Liebe<br>Laura und Peter</p>
+        </article>
+      </section>
+
+      <section class="sticker" aria-labelledby="stickertitel">
+        <header class="sticker-kopf">
+          <h2 id="stickertitel">Chiccos Sticker</h2>
+          <a class="taste zip" href="Chicco-Sticker.zip" download>Alle als ZIP laden <span aria-hidden="true">↓</span></a>
+        </header>
+        <div class="android-import">
+          <a class="taste" href="Chicco.wastickers" download="Chicco.wastickers">Chicco-Stickerpaket laden <span aria-hidden="true">↓</span></a>
+          <p>Zum Importieren des ganzen Sets öffne die Datei in einer kompatiblen App wie Sticker maker und bestätige „Zu WhatsApp hinzufügen“.</p>
+        </div>
+        <ul class="sticker-raster">
+          <li><a href="blumen.png" download="Chicco-Fuer-dich.png" aria-label="Sticker Für dich speichern"><img src="blumen.png" alt="Chicco mit Blumen und dem Spruch Für dich!" width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+          <li><a href="weihnachten.png" download="Chicco-Frohe-Weihnachten.png" aria-label="Sticker Frohe Weihnachten speichern"><img src="weihnachten.png" alt="Chicco mit Weihnachtsmütze und dem Spruch Frohe Weihnachten!" width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+          <li><a href="servas.png" download="Chicco-Na-servas.png" aria-label="Sticker Na servas speichern"><img src="servas.png" alt="Chicco mit strengem Blick und dem Spruch Na servas." width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+          <li><a href="urlaub.png" download="Chicco-Bin-dann-mal-weg.png" aria-label="Sticker Bin dann mal weg speichern"><img src="urlaub.png" alt="Chicco am Strand und der Spruch Bin dann mal weg." width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+          <li><a href="taxi.png" download="Chicco-Ich-lass-mich-fahren.png" aria-label="Sticker Ich lass mich fahren speichern"><img src="taxi.png" alt="Chicco im Kinderwagen und der Spruch Ich lass mich fahren." width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+          <li><a href="schlafen.png" download="Chicco-Heute-wird-nix-mehr.png" aria-label="Sticker Heute wird nix mehr speichern"><img src="schlafen.png" alt="Chicco beim Kuscheln und der Spruch Heute wird nix mehr." width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+          <li><a href="geburtstag.png" download="Chicco-Alter-ist-nur-eine-Zahl.png" aria-label="Sticker Alter ist nur eine Zahl speichern"><img src="geburtstag.png" alt="Chicco mit Geburtstagsballons und dem Spruch Alter ist nur eine Zahl." width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+          <li><a href="snacks.png" download="Chicco-Gibts-was-zum-Essen.png" aria-label="Sticker Gibt’s was zum Essen speichern"><img src="snacks.png" alt="Chicco mit offenem Maul und dem Spruch Gibt’s was zum Essen?" width="512" height="512" loading="lazy"><span>Speichern ↓</span></a></li>
+        </ul>
+      </section>
+      <footer><a class="textlink" href="#filmtitel">Film noch einmal ansehen ↑</a></footer>
+    </div>
+  </main>
+  <noscript><p class="fallback"><a href="film.mp4">Film öffnen</a> · <a href="Chicco-Sticker.zip">Sticker herunterladen</a></p></noscript>
+</body>
+</html>
